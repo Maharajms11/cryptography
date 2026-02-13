@@ -6,6 +6,7 @@ const routes = {
     home: renderHome,
     ancient: renderAncient,
     classical: renderClassical,
+    mechanical: renderMechanical,
     modern: renderModern,
     current: renderCurrent
 };
