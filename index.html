@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Intro | The Evolution of Secrecy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Roboto+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <div class="logo">
+                <span class="logo-icon">KEY</span>
+                <h1>Crypto Intro</h1>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-btn active" data-module="home">Timeline</button>
+                <button class="nav-btn" data-module="ancient">Ancient</button>
+                <button class="nav-btn" data-module="classical">Classical</button>
+                <button class="nav-btn" data-module="mechanical">Mechanical</button>
+                <button class="nav-btn" data-module="modern">Modern</button>
+            </nav>
+        </header>
+
+        <main id="main-content" class="content-area">
+            <!-- Content will be injected here via JavaScript -->
+            <section id="hero" class="hero-section">
+                <h2>The Evolution of Secrecy</h2>
+                <p>From Scytales to Quantum Encryption. Explore how humanity has hidden information throughout history.
+                </p>
+                <button class="cta-btn" onclick="router.load('ancient')">Start Journey</button>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2025 Crypto Intro Learning. Educational Purpose Only.</p>
+        </footer>
+    </div>
+    <script src="script.js" type="module"></script>
+</body>
+
+</html>
